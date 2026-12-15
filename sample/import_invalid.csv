@@ -1,0 +1,4 @@
+name,serial_number,description,site,country,model,region,device-group,profile,environment,tx_max_power1,tx_max_power2,n_chlwidth1,n_chlwidth2,radio_1,radio_2,admin-mode1,admin-mode2
+Gate-B-01,1637Y-1002800201,Short serial,Stadium_South,US,AP560h-FCC,FCC,DG-South-560h,AP560h-G-Wifi,Outdoor,20,20,160,20,1,44,false,false
+Gate-B-02,1637Y-1,Serial too short,Stadium_South,US,AP560h-FCC,FCC,DG-South-560h,AP560h-G-Wifi,Outdoor,20,abc,20,20,6,44,false,false
+Gate-B-01,1637Y-1002800203,Duplicate name,Stadium_South,US,AP510i-FCC,FCC,DG-South-510i,,Inside,18,18,20,20,auto,auto,yes,true

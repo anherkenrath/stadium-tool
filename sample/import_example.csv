@@ -1,0 +1,4 @@
+name,serial_number,description,site,country,model,region,device-group,profile,environment,tx_max_power1,tx_max_power2,n_chlwidth1,n_chlwidth2,radio_1,radio_2,admin-mode1,admin-mode2
+Gate-A-01,1637Y-1002800101,North gate,Stadium_North,US,AP560h-FCC,FCC,DG-North-560h,AP560h-G-Wifi,Outdoor,20,20,20,80,1,149,false,false
+Gate-A-02,1637Y-1002800102,North gate,Stadium_North,US,AP560h-FCC,FCC,DG-North-560h,AP560h-G-Wifi,Outdoor,20,20,20,80,6,44,false,true
+Concourse-01,1637Y-1002800103,Food court,Stadium_North,US,AP510i-FCC,FCC,DG-Concourse,AP510-default,Indoor,18,18,20,40,11,36,true,true
